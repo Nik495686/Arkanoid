@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Breakout Ultimate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="wrapper">
+  <div id="hud">
+    <div class="hud-block">
+      <span class="hud-label">SCORE</span>
+      <span class="hud-val" id="hud-score">000000</span>
+    </div>
+    <div class="hud-block center-hud">
+      <span class="hud-label">LEVEL</span>
+      <span class="hud-val" id="hud-level">01</span>
+    </div>
+    <div class="hud-block">
+      <span class="hud-label">LIVES</span>
+      <span class="hud-val" id="hud-lives">❤️❤️❤️</span>
+    </div>
+  </div>
+
+  <canvas id="c" width="720" height="460"></canvas>
+
+  <div id="powerup-bar"></div>
+</div>
+
+<div id="overlay" class="overlay show">
+  <div class="panel">
+    <div class="panel-glow"></div>
+    <h1 id="title">BREAKOUT</h1>
+    <p id="subtitle">Классический арканоид — уничтожь все кирпичи!</p>
+    <div class="controls-hint">
+      <span>🖱️ Мышь — управление платформой</span>
+      <span>🖱️ Клик / SPACE — запустить мяч</span>
+      <span>P — пауза</span>
+    </div>
+    <button id="startBtn">▶ СТАРТ</button>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
